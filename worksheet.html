@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나의 소중한 관계 카드 · 활동지</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Gowun Dodum",sans-serif;color:#2a2417;background:#e9e3d6;padding:24px}
+.sheet{width:182mm;min-height:262mm;margin:0 auto;background:#fffdf6;padding:16mm 14mm;
+  box-shadow:0 10px 40px rgba(0,0,0,.18);border-radius:4px}
+
+.head{display:flex;justify-content:space-between;align-items:flex-end;
+  border-bottom:3px solid #e0a83a;padding-bottom:10px;margin-bottom:8px}
+.head h1{font-family:"Gaegu",cursive;font-weight:700;font-size:30px;line-height:1.2}
+.head .sub{font-size:12px;color:#8a7f68;margin-top:4px}
+.who{font-size:13px;text-align:right;line-height:2.1;color:#5b523f}
+.who span{display:inline-block;border-bottom:1px solid #b8ab90;width:66px;margin-left:6px}
+
+.tip{background:#fdf3dc;border-left:5px solid #e0a83a;border-radius:0 8px 8px 0;
+  padding:12px 16px;margin:16px 0 20px;font-size:13px;line-height:1.7;color:#5b523f}
+.tip b{color:#b5750c}
+
+h2{font-family:"Gaegu",cursive;font-weight:700;font-size:22px;color:#b5750c;margin:22px 0 10px;
+  display:flex;align-items:center;gap:8px}
+h2::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#e0d3b4 0 8px,transparent 8px 16px)}
+
+.q{margin-bottom:16px}
+.q .label{font-size:14px;font-weight:600;margin-bottom:7px;display:flex;gap:8px;align-items:baseline}
+.q .n{font-family:"Gaegu",cursive;font-weight:700;font-size:20px;color:#e0a83a;line-height:1}
+.line{height:26px;border-bottom:1.5px dashed #cbbfa0}
+.line.first{margin-top:2px}
+
+.card-box{border:2px solid #e0d3b4;border-radius:12px;padding:16px 18px 14px;background:#fffaf0}
+
+.promise{border:2.5px solid #e0a83a;border-radius:14px;padding:16px 18px;background:#fdf3dc;margin-top:8px}
+.promise .label{font-family:"Gaegu",cursive;font-weight:700;font-size:19px;color:#b5750c;margin-bottom:8px}
+
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.three div{border:1.5px solid #e0d3b4;border-radius:10px;padding:10px 8px;text-align:center;
+  font-size:12.5px;line-height:1.5;background:#fffaf0}
+.three b{font-family:"Gaegu",cursive;font-weight:700;font-size:17px;color:#b5750c;display:block;margin-bottom:3px}
+
+.foot{margin-top:22px;padding-top:10px;border-top:1.5px dashed #cbbfa0;
+  font-size:11.5px;color:#8a7f68;display:flex;justify-content:space-between}
+
+.print-btn{position:fixed;right:20px;top:20px;font-family:"Gowun Dodum",sans-serif;font-size:14px;
+  background:#2a2417;color:#ffd166;border:0;border-radius:999px;padding:11px 22px;cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.print-btn:hover{background:#3d3524}
+
+@media print{
+  body{background:#fff;padding:0}
+  .sheet{width:auto;min-height:auto;box-shadow:none;padding:0;border-radius:0}
+  .print-btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">🖨️ 인쇄하기 (A4)</button>
+
+<div class="sheet">
+  <div class="head">
+    <div>
+      <h1>🌹 나의 소중한 관계 카드</h1>
+      <div class="sub">『어린 왕자』와 함께하는 길들임 · 책임 · 성장 수업</div>
+    </div>
+    <div class="who">
+      학년 반<span></span><br>
+      이름<span></span>
+    </div>
+  </div>
+
+  <div class="tip">
+    🦊 여우가 말했어요. <b>“길들인다는 건 서로에게 특별한 존재가 되는 거야.”</b><br>
+    특별해진 만큼 <b>책임</b>도 생겨요. 오늘은 나에게 특별한 것 하나를 떠올려 봅시다.
+  </div>
+
+  <h2>1. 나에게 소중한 것 떠올리기</h2>
+  <div class="card-box">
+    <div class="q">
+      <div class="label"><span class="n">1</span> 나에게 소중한 사람 · 동물 · 물건 · 꿈은 무엇인가요?</div>
+      <div class="line first"></div>
+    </div>
+    <div class="q">
+      <div class="label"><span class="n">2</span> 그것은 왜 소중한가요? (언제부터, 무엇을 함께했나요?)</div>
+      <div class="line first"></div>
+      <div class="line"></div>
+    </div>
+    <div class="q" style="margin-bottom:4px">
+      <div class="label"><span class="n">3</span> 내가 책임질 수 있는 <b>작은 행동</b> 하나는 무엇인가요?</div>
+      <div class="line first"></div>
+    </div>
+  </div>
+
+  <h2>2. 그림으로 그려 보기</h2>
+  <div class="card-box" style="height:52mm;display:flex;align-items:center;justify-content:center;color:#c4b898;font-size:13px">
+    ✏️ 내가 소중하게 여기는 것을 여기에 그려 보세요
+  </div>
+
+  <h2>3. 오늘 배운 세 문장</h2>
+  <div class="three">
+    <div><b>하나</b>길들임은 서로에게<br>특별한 존재가<br>되어 가는 것</div>
+    <div><b>둘</b>특별한 관계에는<br>시간과 기다림이<br>필요하다</div>
+    <div><b>셋</b>관계가 생기면<br>책임도 함께<br>생긴다</div>
+  </div>
+
+  <div class="promise">
+    <div class="label">🌟 오늘의 한 문장 약속</div>
+    <div style="font-size:13px;margin-bottom:6px;color:#5b523f">오늘부터 내가 책임지고 지켜 볼 작은 행동을 한 문장으로 써 봅시다.</div>
+    <div class="line first"></div>
+    <div class="line"></div>
+  </div>
+
+  <div class="foot">
+    <span>초등학생 30분 수업 · 친구가 된다는 것</span>
+    <span>자료 LLM Wiki · 작성 복부인</span>
+  </div>
+</div>
+
+</body>
+</html>
